@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public API Playground</title>
+    <meta name="description" content="A demonstration of integrating multiple public APIs elegantly into a single cohesive interface.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons for lightweight elegant SVGs -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="decorative-blob blob-1"></div>
+    <div class="decorative-blob blob-2"></div>
+
+    <main class="container">
+        <header class="app-header">
+            <h1 class="gradient-text">Public API Playground</h1>
+            <p>Explore distinct public APIs harmonized in one dynamic interface.</p>
+        </header>
+
+        <div class="grid-container">
+            <!-- Card 1: Dog Finder -->
+            <section class="api-card" id="card-dog">
+                <div class="card-header">
+                    <div class="card-icon"><i class="ph ph-dog"></i></div>
+                    <h2>Dog Finder</h2>
+                </div>
+                <div class="card-content">
+                    <div class="state-container" id="dog-state-container">
+                        <div class="placeholder-state">
+                            <i class="ph ph-image"></i>
+                            <p>No dog loaded yet</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button class="btn btn-primary" id="btn-get-dog">
+                        <i class="ph ph-paw-prints"></i> Get Dog
+                    </button>
+                    <button class="btn btn-secondary hidden" id="btn-copy-dog">
+                        <i class="ph ph-copy"></i> Copy Link
+                    </button>
+                </div>
+            </section>
+
+            <!-- Card 2: Joke Generator -->
+            <section class="api-card" id="card-joke">
+                <div class="card-header">
+                    <div class="card-icon"><i class="ph ph-smiley-wink"></i></div>
+                    <h2>Joke Generator</h2>
+                </div>
+                <div class="card-content">
+                    <div class="state-container" id="joke-state-container">
+                        <div class="placeholder-state">
+                            <i class="ph ph-mask-happy"></i>
+                            <p>Ready for a laugh?</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button class="btn btn-primary" id="btn-get-joke">
+                        <i class="ph ph-sparkle"></i> Get Joke
+                    </button>
+                </div>
+            </section>
+
+            <!-- Card 3: Random User Profile -->
+            <section class="api-card" id="card-user">
+                <div class="card-header">
+                    <div class="card-icon"><i class="ph ph-user-circle"></i></div>
+                    <h2>Random User</h2>
+                </div>
+                <div class="card-content">
+                    <div class="state-container" id="user-state-container">
+                        <div class="placeholder-state">
+                            <i class="ph ph-identification-card"></i>
+                            <p>Discover someone new</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button class="btn btn-primary" id="btn-get-user">
+                        <i class="ph ph-users"></i> Get User
+                    </button>
+                </div>
+            </section>
+
+            <!-- Card 4: JSONPlaceholder (Posts) -->
+            <section class="api-card" id="card-post">
+                <div class="card-header">
+                    <div class="card-icon"><i class="ph ph-article"></i></div>
+                    <h2>Random Post</h2>
+                </div>
+                <div class="card-content">
+                    <div class="state-container" id="post-state-container">
+                        <div class="placeholder-state">
+                            <i class="ph ph-file-text"></i>
+                            <p>Fetch a random post</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button class="btn btn-primary" id="btn-get-post">
+                        <i class="ph ph-download-simple"></i> Get Post
+                    </button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+</body>
+</html>
