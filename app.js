@@ -1,5 +1,20 @@
 import { fetchDog, fetchJoke, fetchUser, fetchPost } from './api.js';
 
+// --- Tab Switching Logic ---
+const tabBtns = document.querySelectorAll('.tab-btn');
+const apiCards = document.querySelectorAll('.api-card');
+
+tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+        tabBtns.forEach(b => b.classList.remove('active'));
+        apiCards.forEach(card => card.classList.remove('active-card'));
+        
+        btn.classList.add('active');
+        const targetId = btn.getAttribute('data-target');
+        document.getElementById(targetId).classList.add('active-card');
+    });
+});
+
 // Generic UI State Handlers
 function showLoader(containerId) {
     const container = document.getElementById(containerId);

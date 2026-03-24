@@ -17,15 +17,23 @@
     <div class="decorative-blob blob-1"></div>
     <div class="decorative-blob blob-2"></div>
 
-    <main class="container">
-        <header class="app-header">
-            <h1 class="gradient-text">Public API Playground</h1>
-            <p>Explore distinct public APIs harmonized in one dynamic interface.</p>
-        </header>
+    <nav class="top-navbar">
+        <div class="navbar-logo">
+            <i class="ph ph-codesandbox-logo"></i>
+            <span>API Playground</span>
+        </div>
+        <div class="tabs-navigation">
+            <button class="tab-btn active" data-target="card-dog"><i class="ph ph-dog"></i> Dog API</button>
+            <button class="tab-btn" data-target="card-joke"><i class="ph ph-smiley-wink"></i> Joke API</button>
+            <button class="tab-btn" data-target="card-user"><i class="ph ph-user-circle"></i> User API</button>
+            <button class="tab-btn" data-target="card-post"><i class="ph ph-article"></i> Post API</button>
+        </div>
+    </nav>
 
-        <div class="grid-container">
+    <main class="main-content">
+        <div class="tabs-content">
             <!-- Card 1: Dog Finder -->
-            <section class="api-card" id="card-dog">
+            <section class="api-card active-card" id="card-dog">
                 <div class="card-header">
                     <div class="card-icon"><i class="ph ph-dog"></i></div>
                     <h2>Dog Finder</h2>
